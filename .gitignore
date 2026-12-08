@@ -1,0 +1,5 @@
+# Termp Daten
+*.tmp
+
+#Zwichenspeicher
+cache/
