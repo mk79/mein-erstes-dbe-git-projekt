@@ -3,3 +3,5 @@ Diese Zeile habe ich auf meinem Computer geändert.
 Wichtige Änderung in main.
 Neue Zeile aus meinem Feature-Branch
 bla blubber
+
+Kontakt: Max Mustermann
