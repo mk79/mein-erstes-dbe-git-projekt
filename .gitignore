@@ -6,3 +6,10 @@ cache/
 
 # Protokolle
 *.log
+
+# Rohdaten
+daten/*
+!daten/README.md
+
+# Jupyter
+.ipynb_checkpoints/
