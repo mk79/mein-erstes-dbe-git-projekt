@@ -3,3 +3,6 @@
 
 #Zwichenspeicher
 cache/
+
+# Protokolle
+*.log
